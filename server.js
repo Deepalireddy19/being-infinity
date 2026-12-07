@@ -13,9 +13,9 @@ const user = [{
     "image": "john.png",
     "gender": "Male",
 }]
-app.get('/api/user', (req, res) {
+app.get('/api/user', (req, res) => {
     res.status(200).json(user);
-})
-app.listen(port, function() {
+});
+app.listen(port, function() => {
     console.log(`Server is running on port :http://localhost:${port}`);
 });
